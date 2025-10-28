@@ -1,0 +1,71 @@
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 60px;
+  padding: 12px 24px;
+  display: flex;
+  align-items: center;
+  transition: background-color 0.35s ease;
+  z-index: 1000;
+  background: linear-gradient(to bottom, rgba(0,0,0,0.9) 10%, transparent);
+}
+
+.nav_black {
+  background-color: #111;
+}
+
+.nav_contents {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+/* Logo sits in the normal flow (no fixed) */
+.logo {
+  width: 100px;
+  height: auto;
+  display: block;
+  cursor: pointer;
+}
+
+/* Center links */
+.nav_links {
+  list-style: none;
+  display: flex;
+  gap: 22px;
+  margin: 0;
+  padding: 0;
+  color: #fff;
+  font-weight: 500;
+  align-items: center;
+  justify-content: center;
+}
+
+.nav_links li {
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.nav_links li:hover {
+  color: #e50914;
+}
+
+/* Avatar: explicit size, make sure it's visible and fits */
+.avatar {
+  width: 35px;
+  height: 35px;
+  object-fit: cover;
+  
+  display: block;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+/* safety: ensure images are not hidden by overflow on parent */
+.navbar img {
+  max-width: 100%;
+}
